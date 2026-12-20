@@ -1,10 +1,25 @@
+# Smart Retail Management System
 
-# College Attendance Management System
+**Project by:** Vasundhra
 
-The College Attendance Management System is a database-driven application developed to simplify and improve the process of managing student attendance in colleges. The system maintains organized records of students, faculty members, departments, subjects, and daily attendance details.
+## Project Overview
 
-It allows faculty members to record and update student attendance for each class. It also helps track individual student attendance percentages, identify students with low attendance, and generate detailed attendance reports based on students, subjects, and date ranges.
+Smart Retail Management System is a database project designed for a small supermarket. It manages products, stock, suppliers, customers, employees, sales, payments and reports.
 
-The system uses a relational database to store and manage information securely and consistently. It reduces paperwork, minimizes manual errors, avoids duplicate records, and makes attendance information easier to access and maintain.
+## Project Work
 
-The main objective of this project is to provide an efficient, reliable, and user-friendly solution for managing college attendance records while saving time for faculty members and improving attendance monitoring for college management.
+- Week 01 – Requirements Analysis (SRS)
+- Week 02 – Entity Relationship Model
+- Future stages – Relational Schema and SQL Implementation
+
+## Technologies
+
+- MySQL
+- Database Design
+- ER Modeling
+- SQL
+
+## Repository Structure
+
+- `week01_requirements/` – Software Requirements Specification
+- `week02_er_model/` – ER Diagram and Entity Documentation
